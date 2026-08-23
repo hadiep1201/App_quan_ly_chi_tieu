@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_edit_profile">EDIT PROFILE</string>
+    <string name="settings_section_app">APP SETTINGS</string>
+    <string name="settings_default_currency">Default Currency</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_subtitle">Manage alerts and reminders</string>
+    <string name="settings_section_account">ACCOUNT</string>
+    <string name="settings_edit_name_email">Edit name &amp; email</string>
+    <string name="settings_change_password">Change password</string>
+    <string name="settings_logout">Log out</string>
+    <string name="settings_currency_usd">USD ($)</string>
+    <string name="settings_currency_vnd">VND (₫)</string>
+    <string name="settings_content_desc_back">Back</string>
+    <string name="settings_content_desc_avatar">Profile photo</string>
+    <string name="settings_content_desc_chevron">Open</string>
+</resources>
