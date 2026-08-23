@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My MoneyMate</string>
+    <string name="add_expense_title">Add Expense</string>
+    <string name="hint_note">Note (optional)</string>
+    <string name="type_expense">Expense</string>
+    <string name="type_income">Income</string>
+    <string name="category">CATEGORY</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+    <string name="content_desc_calendar">Date</string>
+    <string name="content_desc_backspace">Backspace</string>
+</resources>
