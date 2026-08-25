@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_app_name">My MoneyMate</string>
+    <string name="auth_login_title">Sign in</string>
+    <string name="auth_login_subtitle">Welcome back. Sign in to continue.</string>
+    <string name="auth_register_title">Create account</string>
+    <string name="auth_register_subtitle">Start tracking your spending in a few steps.</string>
+    <string name="auth_label_name">Name</string>
+    <string name="auth_label_email">Email</string>
+    <string name="auth_label_password">Password</string>
+    <string name="auth_label_confirm_password">Confirm password</string>
+    <string name="auth_hint_name">Your name</string>
+    <string name="auth_hint_email">you@example.com</string>
+    <string name="auth_hint_password">At least 6 characters</string>
+    <string name="auth_hint_confirm_password">Re-enter password</string>
+    <string name="auth_action_login">Sign in</string>
+    <string name="auth_action_logging_in">Signing in…</string>
+    <string name="auth_action_register">Create account</string>
+    <string name="auth_action_registering">Creating account…</string>
+    <string name="auth_no_account">Don\'t have an account?</string>
+    <string name="auth_go_register">Create one</string>
+    <string name="auth_has_account">Already have an account?</string>
+    <string name="auth_go_login">Sign in</string>
+    <string name="auth_error_email_required">Enter your email</string>
+    <string name="auth_error_email_invalid">Enter a valid email</string>
+    <string name="auth_error_password_required">Enter your password</string>
+    <string name="auth_error_password_short">Password must be at least 6 characters</string>
+    <string name="auth_error_name_required">Enter your name</string>
+    <string name="auth_error_confirm_required">Confirm your password</string>
+    <string name="auth_error_password_mismatch">Passwords do not match</string>
+    <string name="auth_content_desc_show_password">Show password</string>
+    <string name="auth_content_desc_hide_password">Hide password</string>
+    <string name="auth_content_desc_logo">My MoneyMate</string>
+</resources>
